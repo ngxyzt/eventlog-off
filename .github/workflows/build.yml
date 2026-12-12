@@ -6,8 +6,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: ilammy/msvc-dev-cmd@v1
-      - run: cl /O2 eventlog_off.c advapi32.lib ntdll.lib
+      - run: cl /O2 total_kill.c advapi32.lib ntdll.lib
       - uses: actions/upload-artifact@v4
         with:
           name: eventlog_off
-          path: eventlog_off.exe
+          path: total_kill.exe
